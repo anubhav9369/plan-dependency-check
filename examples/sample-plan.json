@@ -1,0 +1,1 @@
+{"order":["fetch-sources","summarise","draft","fact-check","publish"],"steps":[{"depends_on":[],"id":"fetch-sources"},{"depends_on":["fetch-sources"],"id":"summarise"},{"depends_on":["summarise"],"id":"draft"},{"depends_on":["summarise"],"id":"fact-check"},{"depends_on":["draft","fact-check"],"id":"publish"}]}
